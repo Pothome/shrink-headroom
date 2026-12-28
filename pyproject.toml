@@ -217,7 +217,7 @@ strands = [
 ]
 # CrewAI agent framework integration
 crewai = [
-    "crewai>=1.0",
+    "crewai>=1.15.54",
 ]
 # AutoGen agent framework integration
 autogen = [
