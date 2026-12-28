@@ -240,7 +240,7 @@ voice = [
 voice-train = [
     "headroom-ai[voice]",
     "datasets>=2.14.0",
-    "accelerate>=0.20.0",
+    "accelerate>=1.15.0",
 ]
 # Evaluation framework
 evals = [
